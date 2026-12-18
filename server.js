@@ -124,11 +124,11 @@ const server = http.createServer(async (req, res) => {
           method: "POST",
           headers: { "api-key": BREVO_KEY, "Content-Type": "application/json", "Accept": "application/json" },
           body: JSON.stringify({
-            sender: { email: "noreply@onsmalltalk.com", name: "Max's Dogs & More website" },
+            sender: { email: "jarvis+websites@onsmalltalk.com", name: "Max's Dogs & More website" },
             to: [{ email: MAILTO }],
             subject: kind === "reservation" ? "[SITE] reservation request from " + name : "[SITE] message from " + name,
             textContent: lines.join("\n"),
-            replyTo: email
+            replyTo: { email }
           })
         });
         const txt = await r.text();
