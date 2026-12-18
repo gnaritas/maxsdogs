@@ -1,0 +1,8 @@
+{
+  "name": "maxsdogs-site",
+  "version": "1.0.0",
+  "description": "Max's Dogs & More — Huntington, TX (t_df626fcb) template-v2 static site + contact relay",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=20" }
+}
