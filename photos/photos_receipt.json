@@ -1,0 +1,41 @@
+{
+ "source": "facebook-page",
+ "page": "facebook.com/profile.php?id=61583170385205",
+ "harvested": "2026-12-18T02:52:00-08:00",
+ "matched_name": "Max's Dogs & More",
+ "notes": "FB Page gallery via logged-out browser lane; fb-5/fb-6 excluded (no brand, AI-style, duplicate bytes), fb-8 excluded (name cut off). shop-3 compressed from 2.5MB PNG source.",
+ "photos": [
+  {
+   "file": "shop-1.jpg",
+   "bytes": 67146,
+   "w": 414,
+   "h": 414,
+   "sha256": "5d1b3cd7b6022ebb06b32d6e8b8334320a97ef503e3b79f68f1962bf1b5318e4",
+   "alt": "Max's Dogs & More \u2014 from hot dog cart to restaurant: Smoky Honey Hog, boba drinks, quesadillas, chili nachos, Mad Chili and loaded dogs"
+  },
+  {
+   "file": "shop-2.jpg",
+   "bytes": 56835,
+   "w": 414,
+   "h": 414,
+   "sha256": "32a1907de51592499958cdbca978f6417a34ca145b51dc8fc37e3b5befd64688",
+   "alt": "Max's Dogs & More grand opening \u2014 980 US HWY 69 S, Huntington, TX, opening December 21"
+  },
+  {
+   "file": "shop-3.jpg",
+   "bytes": 147767,
+   "w": 1200,
+   "h": 444,
+   "sha256": "ab067f09f4d2ee9d3fa94998babedf4b6855d253149cfdd486af028c22f216e9",
+   "alt": "Max's Dogs & More \u2014 gourmet hot dogs, sandwiches, nachos, quesadillas and boba drinks, coming soon to Huntington, Texas"
+  },
+  {
+   "file": "shop-4.jpg",
+   "bytes": 65224,
+   "w": 414,
+   "h": 414,
+   "sha256": "8dcc8cb1fba013bc3a295e970cc8c64414b628d4cd1a122e1ef2c5478e7cbf7c",
+   "alt": "Max's Dogs & More menu \u2014 Mad Max bacon-wrapped dog, Mad Chili, Cajun Dog, single and double combos"
+  }
+ ]
+}
